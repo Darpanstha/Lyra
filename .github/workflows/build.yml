@@ -21,7 +21,7 @@ jobs:
           $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --install "ndk;28.2.13676358" || true
       - name: Build test APK
         run: bash gradlew assembleUniversalFossDebug --stacktrace
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: LYRA-apk
           path: app/build/outputs/apk/**/*.apk
